@@ -4,6 +4,8 @@
 
 DD Fashions is a responsive fashion storefront built with Next.js, React, TypeScript and Tailwind CSS. It is a front-end demo: no payment is collected and no order is stored on a server.
 
+Built with the help of [v0](https://v0.app), Vercel's AI tool.
+
 ## Features
 
 - Product catalogue for Women, Men, Accessories and Footwear
